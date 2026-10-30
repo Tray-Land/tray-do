@@ -20,6 +20,13 @@ open in a flyout styled like the shell's own; click away and it's gone.
   The app has no network access.
 - **Start with Windows**, from Settings in the flyout.
 
+## Install
+
+Download and open the feed:
+[TrayDo.appinstaller](https://github.com/TheJoeFin/tray-do/releases/latest/download/TrayDo.appinstaller).
+Windows installs the right version for your PC (x64 or ARM64) and keeps it updated. Requires
+Windows 10 2004+ or Windows 11.
+
 ## Build and run
 
 Requires Windows 11 (or Windows 10 1809+), the .NET 10 SDK, and Developer Mode turned on.
@@ -38,6 +45,11 @@ Run the tests with:
 ```powershell
 dotnet test TrayDo.Tests
 ```
+
+To make a release, bump `Identity/@Version` in `Package.appxmanifest`, commit, then run
+`.\build-msix-for-gh.ps1`. It builds a signed x64 + ARM64 `.msixbundle` with the auto-updating
+`.appinstaller` feed and creates a draft GitHub release. Publish the draft without changing its
+tag, then run `.\build-msix-for-gh.ps1 -VerifyPublished` to check the live feed.
 
 ## Project layout
 
