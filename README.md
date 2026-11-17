@@ -22,6 +22,8 @@ open in a flyout styled like the shell's own; click away and it's gone.
 
 ## Install
 
+[<img src="docs/MSIX.svg" alt="Install TrayDo (MSIX)" width="212">](https://github.com/TheJoeFin/tray-do/releases/latest/download/TrayDo.appinstaller)
+
 Download and open the feed:
 [TrayDo.appinstaller](https://github.com/TheJoeFin/tray-do/releases/latest/download/TrayDo.appinstaller).
 Windows installs the right version for your PC (x64 or ARM64) and keeps it updated. Requires
